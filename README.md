@@ -42,7 +42,7 @@ Kalau bot kamu sudah memakai `@whiskeysockets/baileys`, pakai alias ini di `pack
 
 ```json
 "dependencies": {
-  "@whiskeysockets/baileys": "github:galzyjaj-code/Likscam-Baileys"
+  "@whiskeysockets/baileys": "galzyjaj-code/Likscam-Baileys"
 }
 ```
 
