@@ -36,7 +36,7 @@ Butuh **Node.js 20+** dan **Git**.
 npm install github:galzyjaj-code/Likscam-Baileys
 ```
 
-Nama paketnya `@poucode/baileys`.
+Nama paketnya `@galzyjaj-code/Likscam-Baileys`.
 
 Kalau bot kamu sudah memakai `@whiskeysockets/baileys`, pakai alias ini di `package.json` supaya kode `import` tidak perlu diubah:
 
